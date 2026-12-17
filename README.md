@@ -54,6 +54,6 @@ Python (diagram drawing), VS Code, GitHub
 - A sitemap helps find missing or unnecessary screens early.
 
 ## Author
-Your Name Here
+K.Kiranmayee
 B.Tech CSE, 3rd Year
 UI/UX Design Internship
