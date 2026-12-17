@@ -1,0 +1,23 @@
+screen_id,section,screen_name,reached_from,purpose,priority
+S01,Onboarding,Welcome screen,App launch (first time),Explain what SpendWise does,Medium
+S02,Onboarding,Sign up / Log in,Welcome screen,Create or access an account,Medium
+S03,Onboarding,Set monthly limit,Sign up / Log in,Set the first monthly spending limit,High
+S04,Home,Monthly summary,Bottom tab: Home,Show money spent against the monthly limit,High
+S05,Home,Budget alert,Monthly summary,Warn when the limit is close,High
+S06,Home,Recent expenses,Monthly summary,Show the latest expenses,Medium
+S07,Home,Expense details,Recent expenses,"View, edit or delete an expense",Low
+S08,Add Expense,Enter amount,Bottom tab: Add,Type how much was spent,High
+S09,Add Expense,Choose category,Enter amount,Pick a category (defaults to last used),High
+S10,Add Expense,Add note / date,Choose category,Optional note and date,Low
+S11,Add Expense,Saved confirmation,Enter amount / Add note,Confirm the expense was saved,High
+S12,Charts,Spending by category,Bottom tab: Charts,Show where money goes,Medium
+S13,Charts,Weekly trend,Spending by category,Show spending over the week,Low
+S14,Charts,Month comparison,Spending by category,Compare this month with last month,Low
+S15,Goals,Goals list,Bottom tab: Goals,List all savings goals,Medium
+S16,Goals,Create a goal,Goals list,"Set a name, amount and target date",Medium
+S17,Goals,Goal progress,Goals list,Show how close a goal is,Medium
+S18,Settings,Profile,Profile icon on Home,Edit name and account details,Low
+S19,Settings,Monthly limit,Profile,Change the monthly limit,Medium
+S20,Settings,Alert settings,Profile,Choose when to get alerts,Medium
+S21,Settings,Categories,Profile,Add or edit categories,Low
+S22,Settings,Help,Profile,Answers to common questions,Low
