@@ -57,4 +57,7 @@ Python (diagram drawing), VS Code, GitHub
 K.Kiranmayee
 B.Tech CSE, 3rd Year
 UI/UX Design Internship
-Intern ID-CIS1303
+Intern ID - CIS1303
+No.of weeks - 4 weeks (14 Dec 2026 to 11 Jan 2027)
+Project name - Information architecture map
+Project scope - Design the structure of the SpendWise app based on the survey findings. The scope covers a sitemap of 6 sections and 22 screens, a user flow for adding an expense, a navigation sketch, a screen inventory, a presentation and a final report.
